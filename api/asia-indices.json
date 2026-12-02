@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "twse_yahoo_chart",
-  "generatedAt": "2026-12-02T06:49:44.549Z",
+  "generatedAt": "2026-12-02T10:45:49.419Z",
   "dataDate": "2026-12-02",
   "count": 3,
   "data": [
@@ -15,7 +15,7 @@
       "currency": "TWD",
       "exchange": "TWSE",
       "dataDate": "2026-12-02",
-      "marketTime": "2026-12-02T06:49:44.549Z",
+      "marketTime": "2026-12-02T10:45:49.419Z",
       "changeRate": -0.69,
       "source": "twse_mi_index"
     },
@@ -37,10 +37,10 @@
       "name": "韓國 KOSPI",
       "enName": "KOSPI Composite",
       "symbol": "^KS11",
-      "value": 5331.1,
+      "value": 5348.86,
       "previousClose": 5284.58,
-      "change": 46.52,
-      "changeRate": 0.88,
+      "change": 64.28,
+      "changeRate": 1.22,
       "currency": "KRW",
       "exchange": "KSC",
       "dataDate": "2026-12-02",
