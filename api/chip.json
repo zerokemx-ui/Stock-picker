@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "tdcc_shareholding_twse_t86",
-  "generatedAt": "2026-12-15T09:59:57.293Z",
+  "generatedAt": "2026-12-15T12:08:36.420Z",
   "shareholding": {
     "source": "TDCC 集保股權分散表",
     "url": "https://opendata.tdcc.com.tw/getOD.ashx?id=1-5",
@@ -1694,9 +1694,9 @@
         {
           "date": "2026-12-15",
           "foreign": 10350,
-          "trust": -7752,
+          "trust": -7824,
           "dealer": 2030,
-          "netTotal": 4628
+          "netTotal": 4556
         }
       ]
     },
@@ -12578,9 +12578,9 @@
         {
           "date": "2026-12-15",
           "foreign": 249,
-          "trust": -115,
+          "trust": -178,
           "dealer": 14,
-          "netTotal": 147
+          "netTotal": 84
         }
       ]
     },
@@ -14780,9 +14780,9 @@
         {
           "date": "2026-12-15",
           "foreign": -4242,
-          "trust": -3538,
+          "trust": -3883,
           "dealer": -744,
-          "netTotal": -8525
+          "netTotal": -8870
         }
       ]
     },
@@ -14882,9 +14882,9 @@
         {
           "date": "2026-12-15",
           "foreign": 1329,
-          "trust": -1599,
+          "trust": -1588,
           "dealer": -237,
-          "netTotal": -507
+          "netTotal": -496
         }
       ]
     },
@@ -14984,9 +14984,9 @@
         {
           "date": "2026-12-15",
           "foreign": -5106,
-          "trust": 1311,
+          "trust": 1328,
           "dealer": 719,
-          "netTotal": -3076
+          "netTotal": -3059
         }
       ]
     },
@@ -15304,9 +15304,9 @@
         {
           "date": "2026-12-15",
           "foreign": 1578,
-          "trust": 506,
+          "trust": 210,
           "dealer": 58,
-          "netTotal": 2141
+          "netTotal": 1845
         }
       ]
     },
@@ -15457,9 +15457,9 @@
         {
           "date": "2026-12-15",
           "foreign": -9502,
-          "trust": -1144,
+          "trust": -1111,
           "dealer": 1755,
-          "netTotal": -8891
+          "netTotal": -8858
         }
       ]
     },
@@ -16533,9 +16533,9 @@
         {
           "date": "2026-12-15",
           "foreign": 738,
-          "trust": -707,
+          "trust": -706,
           "dealer": 60,
-          "netTotal": 91
+          "netTotal": 92
         }
       ]
     },
@@ -17275,9 +17275,9 @@
         {
           "date": "2026-12-15",
           "foreign": 2609,
-          "trust": -3175,
+          "trust": -2826,
           "dealer": 147,
-          "netTotal": -419
+          "netTotal": -70
         }
       ]
     },
@@ -17813,9 +17813,9 @@
         {
           "date": "2026-12-15",
           "foreign": -886,
-          "trust": 596,
+          "trust": 613,
           "dealer": 16,
-          "netTotal": -275
+          "netTotal": -258
         }
       ]
     },
@@ -19988,7 +19988,7 @@
         {
           "date": "2026-12-15",
           "foreign": -5,
-          "trust": -705,
+          "trust": -704,
           "dealer": 269,
           "netTotal": -441
         }
@@ -27254,9 +27254,9 @@
         {
           "date": "2026-12-15",
           "foreign": 3893,
-          "trust": -13419,
+          "trust": -13776,
           "dealer": 4554,
-          "netTotal": -4973
+          "netTotal": -5330
         }
       ]
     },
@@ -28987,9 +28987,9 @@
         {
           "date": "2026-12-15",
           "foreign": 467,
-          "trust": -556,
+          "trust": -680,
           "dealer": 44,
-          "netTotal": -45
+          "netTotal": -169
         }
       ]
     },
@@ -29970,9 +29970,9 @@
         {
           "date": "2026-12-15",
           "foreign": 1955,
-          "trust": -1287,
+          "trust": -1315,
           "dealer": -62,
-          "netTotal": 606
+          "netTotal": 578
         }
       ]
     },
@@ -32607,9 +32607,9 @@
         {
           "date": "2026-12-15",
           "foreign": 8507,
-          "trust": -2100,
+          "trust": -4174,
           "dealer": 47,
-          "netTotal": 6454
+          "netTotal": 4380
         }
       ]
     },
@@ -35502,9 +35502,9 @@
         {
           "date": "2026-12-15",
           "foreign": 195,
-          "trust": 3,
+          "trust": 80,
           "dealer": -22,
-          "netTotal": 175
+          "netTotal": 252
         }
       ]
     },
@@ -38658,9 +38658,9 @@
         {
           "date": "2026-12-15",
           "foreign": -418,
-          "trust": 95,
+          "trust": 430,
           "dealer": 17,
-          "netTotal": -305
+          "netTotal": 30
         }
       ]
     },
@@ -38751,9 +38751,9 @@
         {
           "date": "2026-12-15",
           "foreign": 19,
-          "trust": 27,
+          "trust": 86,
           "dealer": 13,
-          "netTotal": 60
+          "netTotal": 119
         }
       ]
     },
@@ -56174,9 +56174,9 @@
         {
           "date": "2026-12-15",
           "foreign": -595,
-          "trust": 1964,
+          "trust": 3324,
           "dealer": 470,
-          "netTotal": 1840
+          "netTotal": 3200
         }
       ]
     },
@@ -57220,9 +57220,9 @@
         {
           "date": "2026-12-15",
           "foreign": 144,
-          "trust": -5,
+          "trust": 45,
           "dealer": 20,
-          "netTotal": 159
+          "netTotal": 209
         }
       ]
     },
@@ -57673,9 +57673,9 @@
         {
           "date": "2026-12-15",
           "foreign": -18,
-          "trust": 0,
+          "trust": 73,
           "dealer": 13,
-          "netTotal": -5
+          "netTotal": 68
         }
       ]
     },
@@ -58492,9 +58492,9 @@
         {
           "date": "2026-12-15",
           "foreign": -242,
-          "trust": 0,
+          "trust": 175,
           "dealer": -19,
-          "netTotal": -261
+          "netTotal": -86
         }
       ]
     },
@@ -69938,9 +69938,9 @@
         {
           "date": "2026-12-15",
           "foreign": 282,
-          "trust": -107,
+          "trust": -122,
           "dealer": 3,
-          "netTotal": 178
+          "netTotal": 163
         }
       ]
     },
@@ -73913,9 +73913,9 @@
         {
           "date": "2026-12-15",
           "foreign": 4382,
-          "trust": -2594,
+          "trust": -2585,
           "dealer": -37,
-          "netTotal": 1752
+          "netTotal": 1761
         }
       ]
     },
