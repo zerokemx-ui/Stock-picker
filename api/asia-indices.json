@@ -1,8 +1,8 @@
 {
   "success": true,
   "source": "twse_yahoo_chart",
-  "generatedAt": "2026-12-28T19:58:35.835Z",
-  "dataDate": "2026-12-28",
+  "generatedAt": "2026-12-29T00:16:09.286Z",
+  "dataDate": "2026-12-29",
   "count": 3,
   "data": [
     {
@@ -15,7 +15,7 @@
       "currency": "TWD",
       "exchange": "TWSE",
       "dataDate": "2026-12-28",
-      "marketTime": "2026-12-28T19:58:35.835Z",
+      "marketTime": "2026-12-29T00:16:09.286Z",
       "changeRate": -0.45,
       "source": "twse_mi_index"
     },
@@ -23,14 +23,14 @@
       "name": "日經 225",
       "enName": "Nikkei 225",
       "symbol": "^N225",
-      "value": 60245.04,
-      "previousClose": 60615.39,
-      "change": -370.35,
-      "changeRate": -0.61,
+      "value": 60438.52,
+      "previousClose": 60245.04,
+      "change": 193.48,
+      "changeRate": 0.32,
       "currency": "JPY",
       "exchange": "OSA",
-      "dataDate": "2026-12-25",
-      "marketTime": "2026-12-25T00:00:00.000Z",
+      "dataDate": "2026-12-29",
+      "marketTime": "2026-12-29T00:00:00.000Z",
       "source": "yahoo_chart"
     },
     {
