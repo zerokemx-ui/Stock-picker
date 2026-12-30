@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "twse_yahoo_chart",
-  "generatedAt": "2026-12-30T14:26:02.691Z",
+  "generatedAt": "2026-12-30T15:32:49.659Z",
   "dataDate": "2026-12-30",
   "count": 3,
   "data": [
@@ -15,7 +15,7 @@
       "currency": "TWD",
       "exchange": "TWSE",
       "dataDate": "2026-12-30",
-      "marketTime": "2026-12-30T14:26:02.691Z",
+      "marketTime": "2026-12-30T15:32:49.659Z",
       "changeRate": 0.78,
       "source": "twse_mi_index"
     },
@@ -23,28 +23,28 @@
       "name": "日經 225",
       "enName": "Nikkei 225",
       "symbol": "^N225",
-      "value": 61060.46,
-      "previousClose": 60755.81,
-      "change": 304.65,
-      "changeRate": 0.5,
+      "value": 60755.81,
+      "previousClose": 59947.27,
+      "change": 808.54,
+      "changeRate": 1.35,
       "currency": "JPY",
       "exchange": "OSA",
-      "dataDate": "2026-12-30",
-      "marketTime": "2026-12-30T00:00:00.000Z",
+      "dataDate": "2026-12-29",
+      "marketTime": "2026-12-29T00:00:00.000Z",
       "source": "yahoo_chart"
     },
     {
       "name": "韓國 KOSPI",
       "enName": "KOSPI Composite",
       "symbol": "^KS11",
-      "value": 5177.8,
-      "previousClose": 5238.44,
-      "change": -60.64,
-      "changeRate": -1.16,
+      "value": 5238.44,
+      "previousClose": 5139.09,
+      "change": 99.35,
+      "changeRate": 1.93,
       "currency": "KRW",
       "exchange": "KSC",
-      "dataDate": "2026-12-30",
-      "marketTime": "2026-12-30T00:00:00.000Z",
+      "dataDate": "2026-12-29",
+      "marketTime": "2026-12-29T00:00:00.000Z",
       "source": "yahoo_chart"
     }
   ]
