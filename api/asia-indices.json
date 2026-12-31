@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "twse_yahoo_chart",
-  "generatedAt": "2026-12-31T14:37:52.061Z",
+  "generatedAt": "2026-12-31T15:43:20.488Z",
   "dataDate": "2026-12-31",
   "count": 3,
   "data": [
@@ -15,7 +15,7 @@
       "currency": "TWD",
       "exchange": "TWSE",
       "dataDate": "2026-12-31",
-      "marketTime": "2026-12-31T14:37:52.061Z",
+      "marketTime": "2026-12-31T15:43:20.488Z",
       "changeRate": -0.62,
       "source": "twse_mi_index"
     },
